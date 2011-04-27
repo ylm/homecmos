@@ -1,0 +1,7 @@
+#summary Project overview
+
+= Introduction =
+
+Welcome to the Home CMOS project!
+
+The goal of this project is to develop a hobbyist-friendly process for microfabrication of CMOS and MEMS devices.
