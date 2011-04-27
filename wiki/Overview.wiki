@@ -5,3 +5,5 @@
 Welcome to the Home CMOS project!
 
 The goal of this project is to develop a hobbyist-friendly process for microfabrication of CMOS and MEMS devices.
+
+We are trying to keep costs to a minimum and avoid the need for dangerous and difficult processes such as CVD.
