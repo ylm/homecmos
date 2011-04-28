@@ -5,7 +5,7 @@
 
 ----
 
-== Spin coater ==
+== [SpinCoater Spin coater] ==
 
 === Status ===
 
