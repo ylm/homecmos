@@ -1,0 +1,71 @@
+#summary Current status of the project
+#labels Featured
+
+= Project Status=
+
+----
+
+== Spin coater ==
+
+=== Status ===
+
+A spin coater has been constructed out of easily available materials and tested. It works well but lacks precise speed / acceleration control or a tachometer.
+
+=== Future ===
+
+  * Document current version of hardware
+  * Design digital tachometer for current version
+  * Create rev 2 coater with digital speed control and ramp rate adjustment etc
+
+----
+
+== Lithography ==
+
+=== Status ===
+
+Successful and reliable patterning of dry-film photoresist by projection photolithography has been demonstrated at λ = 15 μm across a 37λ circular field. The process has been shrunk to λ = 5 μm across a 110λ circular field in tests, however the illumination is currently uneven and under/overexposure is unavoidable. A better UV source will be ordered shortly and is expected to correct these problems.
+
+The current state of the hardware has been documented to a reasonable level.
+
+=== Future ===
+
+  * Test new UV source and fully debug 5 μm process
+  * Explore shrinking to 2 μm using immersion lithography and 100x objective
+  * Test spin-coated SP24 photoresist. Sensitivity compared to dry film is unknown; so is adhesion to silicon.
+
+----
+
+== Etching ==
+
+=== Status ===
+
+No experimental work has been done in this area yet. Current research suggest that tantalum pentoxide hardmask (patterned with dilute HF) followed by wet etching in 30% KOH / 15% IPA / 55% water will give good results.
+
+== TODO ===
+
+  * Acquire materials
+  * Do process development
+
+----
+
+== Thermal evaporation ==
+
+=== Status ===
+
+No work done to date.
+
+=== TODO ===
+
+  * Write todo list!
+
+----
+
+== DC sputtering ==
+
+=== Status ===
+
+No work done to date.
+
+=== TODO ===
+
+  * Write todo list!
