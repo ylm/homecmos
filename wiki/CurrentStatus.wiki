@@ -19,7 +19,7 @@ A spin coater has been constructed out of easily available materials and tested.
 
 ----
 
-== Lithography ==
+== [Lithography] ==
 
 === Status ===
 
@@ -36,7 +36,7 @@ The current state of the hardware has been documented to a reasonable level.
 
 ----
 
-== Etching ==
+== [Etching] ==
 
 === Status ===
 
@@ -49,7 +49,7 @@ No experimental work has been done in this area yet. Current research suggest th
 
 ----
 
-== Thermal evaporation ==
+== [Evaporation Thermal evaporation] ==
 
 === Status ===
 
@@ -61,7 +61,7 @@ No work done to date.
 
 ----
 
-== DC sputtering ==
+== [Sputtering DC sputtering] ==
 
 === Status ===
 
