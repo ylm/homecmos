@@ -9,4 +9,5 @@ Has some stability issues on Debian-based Linux distros but the author is relati
 
 = Magic (link?) =
 
-= GNU Electric (http://www.gnu.org/software/electric/) = Free and open source. Uses Java as runtime. Cross platform.
+= GNU Electric (http://www.gnu.org/software/electric/) = 
+Free and open source. Uses Java as runtime. Cross platform.
