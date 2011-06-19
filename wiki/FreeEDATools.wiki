@@ -5,7 +5,8 @@ Free but not open source. Most of the CAD libraries in the repository are in Gla
 
 Has some stability issues on Debian-based Linux distros but the author is relatively responsive when given a detailed bug report.
 
-= Alliance (link?) =
+= Alliance (http://www-asim.lip6.fr/recherche/alliance/) =
+Free And open source. Only runs on specific Linux Distributions. More information can be found on the site, though site is partially in French.
 
 = Magic (link?) =
 
