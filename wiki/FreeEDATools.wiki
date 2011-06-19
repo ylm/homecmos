@@ -1,0 +1,10 @@
+#summary List of EDA tools distributed free of charge. Most but not all are open source.
+
+= Glade (http://www.peardrop.co.uk/glade/) =
+Free but not open source. Most of the CAD libraries in the repository are in Glade format.
+
+= Alliance (link?) =
+
+= Magic (link?) =
+
+= GNU Electric (link?) =
