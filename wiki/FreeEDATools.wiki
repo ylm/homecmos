@@ -3,6 +3,8 @@
 = Glade (http://www.peardrop.co.uk/glade/) =
 Free but not open source. Most of the CAD libraries in the repository are in Glade format.
 
+Has some stability issues on Debian-based Linux distros but the author is relatively responsive when given a detailed bug report.
+
 = Alliance (link?) =
 
 = Magic (link?) =
