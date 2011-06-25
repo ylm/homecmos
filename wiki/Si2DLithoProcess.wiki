@@ -1,0 +1,51 @@
+#summary Process for 2D wet etching of Si with KOH
+
+= Overview =
+
+== Purpose =
+
+This process is used for patterning a silicon substrate by wet etching with KOH or TMAH. Instead of LPCVD Si,,3,,N,,4,, the hardmask is Ta,,2,,O,,5,, deposited by a sol-gel process.
+
+Sidewalls of the etch are vertical for `<110>` and approximately 54.7 degrees to the surface for `<100>`. There is no significant etching of `<111>` planes.
+
+== Status ==
+
+Under active development, no good yields yet. Check lab notes for latest status.
+
+== Possible yield issues ==
+
+Tantalumfilm contains denatured alcohol (ethanol mixed with approx. 5% methanol) which slowly attacks many positive photoresists. Adequate hard baking, combined with prompt spinning immediately after applying Tantalumfilm, can minimize this problem but not eliminate it entirely. Research into this issue is ongoing.
+
+----
+
+= Materials =
+  * Suitable substrate (`<100>` or `<110>` Si)
+  * Tantalumfilm (16% wt. Ta,,2,,Cl,,10,, in ethanol/methanol)
+  * Distilled water (DI preferred)
+  * KOH flakes (Other literature suggests TMAH may be substituted if K^+^ contamination is a concern, such as for CMOS. We currently have little information on the properties of TMAH, details are welcome.)
+  * 3% HF
+  * Acetone
+  * Compressed air, N2, duster spray, or equivalent
+  * Lab oven
+  * Lint-free swabs
+  * Hot plate
+  * Spin coater
+  * Plastic centrifuge tubes
+
+= Process =
+
+  # Use standard photolithography process to produce negative pattern (resist where etching is desired) on substrate.
+  # Hard bake substrate. Details of this step are still being studied.
+  # Place substrate on spin coater. Apply one drop of Tantalumfilm and immediately spin (optimal parameters still being determined).
+  # Place substrate in petri dish or similar wide container. Apply several drops of acetone and gently rub surface with a lint-free swab using extremely light pressure until photoresist and attached Tantalumfilm have been removed. Verify good lift-off under optical microscope.
+  # Bake hardmask in air at 200C for 60 minutes.
+  # Prepare solution of 30% by weight KOH in distilled water.
+  # Heat KOH solution to 85C on hot plate.
+  # Etch substrate in KOH until desired etch depth is achieved (TODO: link to etch rate chart).
+  # Optional dilute HCl rinse to ensure non-alkaline pH.
+  # Distilled water rinse.
+  # Verify correct etch depth under optical microscope.
+  # Place substrate in centrifuge tube, add 1 ml 3% HF.
+  # Place tube in water bath at 60C and etch 5 mins or until hardmask is completely removed.
+  # Remove tube from heat, suction HF.
+  # Distilled water rinse.
