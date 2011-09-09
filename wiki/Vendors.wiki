@@ -35,3 +35,5 @@
   Materials science related supplies including wafers up to 6 inch diameter sold in units of one.
   * University Wafer (http://www.universitywafer.com/)
   Has a wider selection than MTI but minimum orders are high.
+  * Latech (http://www.latech.com.sg/en_product_show.asp?id=77#bjia)
+  No minimum order. For Singapore based fabs only.
