@@ -3,12 +3,9 @@
 
 = Introduction =
 
-Add your content here.
+This page talks about the fabrication of SQUIDs in detail and shows some circuits using SQUIDs
 
 
 = Details =
 
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
+Stub page.
