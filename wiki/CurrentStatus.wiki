@@ -23,16 +23,15 @@ A spin coater has been constructed out of easily available materials and tested.
 
 === Status ===
 
-Successful and reliable patterning of dry-film photoresist by projection photolithography has been demonstrated at λ = 15 μm across a 37λ circular field. The process has been shrunk to λ = 5 μm across a 110λ circular field in tests, however the illumination is currently uneven and under/overexposure is unavoidable. A better UV source will be ordered shortly and is expected to correct these problems.
+Successful and reliable patterning of spin-coated photoresist by projection photolithography has been demonstrated at 20 μm design rules across a 400μm circular field. The process has been shrunk to a 5 μm design rule across a 500μm circular field in tests, however yields have been poor.
 
 The current state of the hardware has been documented to a reasonable level.
 
 === Future ===
 
-  * Test new UV source and fully debug 5 μm process
+  * Play with optics, fully debug 5 μm process
   * Explore shrinking to 2 μm using immersion lithography and 100x objective
   * Explore shrinking to 1 μm using double patterning
-  * Test spin-coated SP24 photoresist. Sensitivity compared to dry film is unknown; so is adhesion to silicon.
 
 ----
 
@@ -40,7 +39,7 @@ The current state of the hardware has been documented to a reasonable level.
 
 === Status ===
 
-No experimental work has been done in this area yet. Current research suggest that tantalum pentoxide hardmask (patterned with dilute HF) followed by wet etching in 30% KOH / 15% IPA / 55% water will give good results.
+Wet etching of evaporated copper films over chromium adhesion layer has been tested on 20μm features.
 
 == TODO ===
 
