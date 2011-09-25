@@ -7,4 +7,29 @@ Welcome to the Home CMOS project!
 
 The goal of this project is to develop a hobbyist-friendly process for microfabrication of CMOS and MEMS devices.
 
-We are trying to keep costs to a minimum and avoid the need for dangerous and difficult processes such as CVD.
+We are trying to keep costs to a minimum and avoid the need for dangerous and difficult processes such as CVD, instead preferring techniques like vacuum evaporation or spin coating.
+
+== Chip pics ==
+
+While we have not yet created a working IC or MEMS device, significant progress in this direction has been made. Here are some recent photos from the project.
+
+<table border='1' cellspacing='0' cellpadding='2'>
+<tr>
+<td width='350px'>
+<a href='http://code.google.com/p/homecmos/source/browse/wiki/images/S7301603_fullres.jpg'>http://homecmos.googlecode.com/svn/wiki/images/S7301603_thumb.jpg</a> <br/>
+Nyanotechnology! This nyan cat is etched into a 200nm thick copper film and is around 600μm from head to tail.
+</td>
+<td width='350px'>
+<a href='http://code.google.com/p/homecmos/source/browse/wiki/images/die_i4_002_fullres.jpg'>http://homecmos.googlecode.com/svn/wiki/images/die_i4_002_thumb.jpg</a><br/>
+Chip #5I4 (20 μm half-pitch lines in evaporated copper on silicon) seen at 170x magnification.
+</td>
+</tr>
+<tr>
+<td width='350px'>
+<a href='http://code.google.com/p/homecmos/source/browse/wiki/images/die_i4_009_fullres.jpg'>http://homecmos.googlecode.com/svn/wiki/images/die_i4_009_thumb.jpg</a><br/>
+Chip #5I4 seen at 1000x magnification.
+</td>
+<td>
+</td>
+</tr>
+</table>
