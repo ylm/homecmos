@@ -39,7 +39,9 @@ The current state of the hardware has been documented to a reasonable level.
 
 === Status ===
 
-Wet etching of evaporated copper films over chromium adhesion layer has been tested on 20μm features.
+Wet etching of evaporated copper films over chromium adhesion layer has been tested on 20μm features with good yields (although it is uncertain whether the chromium was completely removed).
+
+Wet etching of silicon with KOH using either evaporated copper or tantalum pentoxide hardmasks is an active area of work however no successful etches have occurred as of this writing.
 
 == TODO ===
 
