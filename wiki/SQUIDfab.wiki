@@ -28,3 +28,6 @@ Etching was done using Hydrochloric acid at 30% concentration.
 Then the thing was baked in a furnace at about 700+ degrees for 10 minutes.
 
 Then I tested the device by applying 5v to the wires (stuck to wafer with conductive epoxy)
+
+Mistake: Should have used HF instead of HCl.
+Retrying soon
