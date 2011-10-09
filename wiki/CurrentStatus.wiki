@@ -32,6 +32,7 @@ The current state of the hardware has been documented to a reasonable level.
   * Play with optics, fully debug 5 μm process
   * Explore shrinking to 2 μm using immersion lithography and 100x objective
   * Explore shrinking to 1 μm using double patterning
+  * ashaw is planning to design a laser direct-write system for mask fabrication.
 
 ----
 
