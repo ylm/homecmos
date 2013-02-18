@@ -1,4 +1,5 @@
 #summary Many semiconductor supplies are hard to find in small quantities - here are some vendors to start you out.
+#labels Featured
 
 = Cleanroom accessories = 
 
@@ -35,6 +36,6 @@
   Materials science related supplies including wafers up to 6 inch diameter sold in units of one.
   * University Wafer (http://www.universitywafer.com/)
   Has a wider selection than MTI but minimum orders are high.
-  * Latech (http://www.latech.com.sg/en_product_show.asp?id=77#bjia)
-  Minimum order of 2 and above. Prices are lower than USD $30 for orders above 2 and above. You can customize the specifications of the wafers to your liking. Ships outside Singapore but with delivery charge. Also supplies lab equipment.
+  * Singapore Optics Shop (http://optics.sg/main.html)
+   This supplier does not have much of a minimum order (Keep orders above or equal to 5 wafers) but prices can be quite high for small wafers. They do other wafers like Germanium and also has quite a lot of other cool stuff. They do ship to countries outside Singapore. Price will include SGD $30 handling fee.
   * Or try one of the vendors listed at http://www.cleanroom.byu.edu/EW_Purchase.phtml or at http://mmoll.web.cern.ch/mmoll/links/silicon.htm
