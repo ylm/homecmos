@@ -7,27 +7,6 @@ This page talks about the fabrication of SQUIDs in detail and shows some circuit
 
 = Latest Updates =
 
-The experiment fails. The previously fabricated devices used to work for a while then fails. Now, the device won't even work.
+I haven't been active on this page for a long time. Currently, I am working on getting basic stuff back up after a whole lot of changes like the closure of the lab I used to have. Some of the issues I encountered include getting contaminants out from commercial cleaning products that use HF. 
 
-Details:
-
-Silicon used: Silicon Isotope 29
-Doping: Boron
-Conductivity: P-Type
-
-I let an Oxide layer grow on the wafer (using tantalumfilm)
-
-Then, what I did was the normal photolithography stuff.
-Which is put the photoresist, and spin it with a spin coater.
-Then I put the mask into the box, then put the wafer into the box below the mask (separated by glass) and turn the lamps on.
-
-Development was done using developer bought at an electronics store.
-
-Etching was done using Hydrochloric acid at 30% concentration.
-
-Then the thing was baked in a furnace at about 700+ degrees for 10 minutes.
-
-Then I tested the device by applying 5v to the wires (stuck to wafer with conductive epoxy)
-
-Mistake: Should have used HF instead of HCl.
-Retrying soon
+I'll try to get up some pictures of a design up in the next week or two. 
